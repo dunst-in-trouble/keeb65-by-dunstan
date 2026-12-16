@@ -18,3 +18,5 @@ wanted creamy and muted, so not aluminum (also more pricey)
 making it so i can cad it
 
 <img width="2878" height="1687" alt="image" src="https://github.com/user-attachments/assets/142f3aab-48f1-46a2-b505-67c2895fc200" />
+
+<img width="2878" height="1691" alt="image" src="https://github.com/user-attachments/assets/5771a613-fdaa-4380-acfd-b9eb094c92f2" />
