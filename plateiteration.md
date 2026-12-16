@@ -8,3 +8,7 @@ Raw DXF file ^
 
 
 <img width="2878" height="1692" alt="image" src="https://github.com/user-attachments/assets/790592f4-5c24-418c-b61b-460a4da13a6b" />
+
+wanted creamy and muted, so not aluminum (also more pricey)
+
+<img width="2878" height="1687" alt="image" src="https://github.com/user-attachments/assets/81eff2a4-59dd-4ef5-a123-6e9f76b5b8a6" />
