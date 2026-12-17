@@ -4,8 +4,9 @@
 [{w:2.25},"Shift","Z","X","C","V","B","N","M",",",".","/",{w:1.75},"Shift","Up","End"],
 [{w:1.25},"Ctrl",{w:1.25},"Win",{w:1.25},"Alt",{w:6.25},"","Alt","Fn","Ctrl","Left","Down","Right"]
 
-Raw DXF file ^ 
+Raw JSON ^ 
 
+Turned the JSON into a DXF file ->
 
 <img width="2878" height="1692" alt="image" src="https://github.com/user-attachments/assets/790592f4-5c24-418c-b61b-460a4da13a6b" />
 
