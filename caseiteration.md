@@ -461,3 +461,4 @@ EOF
 
 feet for case^
 
+<img width="2878" height="1798" alt="image" src="https://github.com/user-attachments/assets/2e2811dc-5f3a-4641-b411-6d60a196cfae" />
