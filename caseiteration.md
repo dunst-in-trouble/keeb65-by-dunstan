@@ -1,11 +1,29 @@
+# case iteration
+
+cherry wood frame on top, 5 mm frosted acrylic floor so the underglow shows through, and two wooden feet in the back to tilt it. modeled in SOLIDWORKS.
+
+![how the case goes together](images/case-layout.png)
+
+## frame
+
 <img width="2878" height="1792" alt="image" src="https://github.com/user-attachments/assets/d50b6911-ec22-4cc5-8e1c-2e6cdf6a3b2d" />
 
 wooden edge ^
+
+the cutout in the back is for the usb-c cable.
+
+## floor
 
 DXF file that was then converted into a sketch then extruded (used Claude to generate the file) 
 
 <img width="2878" height="1798" alt="image" src="https://github.com/user-attachments/assets/1d972a19-1d93-4814-bf0a-ea3c86b1937a" />
 
+25 holes: 9 for the pcb, 12 for the frame and 4 for the feet.
+
+<details>
+<summary>the DXF itself (it's long)</summary>
+
+```
 0
 SECTION
 2
@@ -456,15 +474,30 @@ CUT
 ENDSEC
 0
 EOF
+```
+
+</details>
+
+## feet
 
 <img width="2872" height="1787" alt="image" src="https://github.com/user-attachments/assets/a72c26f2-3ede-4a72-890c-bd5ddd68d487" />
 
 feet for case^
 
+rounded the corners and added screw holes:
+
 <img width="2878" height="1798" alt="image" src="https://github.com/user-attachments/assets/2e2811dc-5f3a-4641-b411-6d60a196cfae" />
+
+made the holes smaller so the screws have something to bite into:
 
 <img width="2878" height="1797" alt="image" src="https://github.com/user-attachments/assets/529708f7-0d7d-473e-888d-a2394912838c" />
 
+## all together
+
 <img width="2878" height="1798" alt="image" src="https://github.com/user-attachments/assets/dea97a8b-4712-4ba3-ad02-a774995b141f" />
 
+## files
 
+- [frame](case/keeb65-frame.step), [floor](case/keeb65-floor.step) and [foot](case/keeb65-foot.step) (make 2) as STEP files
+- [floor DXF for the laser cutter](case/floor-acrylic-5mm.dxf)
+- frame and feet DXFs that the sketches came from: [frame](case/frame-body.dxf), [usb opening](case/frame-usb-opening.dxf), [frame screw holes](case/frame-pilot-holes.dxf), [feet](case/feet.dxf)
