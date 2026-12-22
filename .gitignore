@@ -1,0 +1,9 @@
+# kicad stuff that does not need to be here
+.history/
+_restore_backup_*/
+*-backups/
+*.kicad_prl
+*-bak
+*.lck
+~*
+fp-info-cache
