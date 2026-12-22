@@ -1,6 +1,6 @@
 # pcb iteration
 
-every version of the board, from a blank schematic to the one i ordered. screenshots in order.
+how the board went from a blank schematic to the one i ordered, in order.
 
 the actual files are in [pcb/](pcb), or read the [schematic as a PDF](pcb/schematic.pdf).
 

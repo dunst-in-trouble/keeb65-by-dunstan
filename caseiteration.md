@@ -500,4 +500,4 @@ made the holes smaller so the screws have something to bite into:
 
 - [frame](case/keeb65-frame.step), [floor](case/keeb65-floor.step) and [foot](case/keeb65-foot.step) (make 2) as STEP files
 - [floor DXF for the laser cutter](case/floor-acrylic-5mm.dxf)
-- frame and feet DXFs that the sketches came from: [frame](case/frame-body.dxf), [usb opening](case/frame-usb-opening.dxf), [frame screw holes](case/frame-pilot-holes.dxf), [feet](case/feet.dxf)
+- outlines and screw hole positions for the wood parts, as DXFs: [frame](case/frame-body.dxf), [usb opening](case/frame-usb-opening.dxf), [frame screw holes](case/frame-pilot-holes.dxf), [feet](case/feet.dxf)
