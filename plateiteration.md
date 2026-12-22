@@ -21,3 +21,5 @@ making it so i can cad it
 <img width="2878" height="1687" alt="image" src="https://github.com/user-attachments/assets/142f3aab-48f1-46a2-b505-67c2895fc200" />
 
 <img width="2878" height="1691" alt="image" src="https://github.com/user-attachments/assets/5771a613-fdaa-4380-acfd-b9eb094c92f2" />
+
+<img width="1637" height="1612" alt="image" src="https://github.com/user-attachments/assets/81533670-ef2b-4207-a5a4-c6a1dcc86db3" />
